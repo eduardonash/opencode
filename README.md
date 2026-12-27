@@ -1,5 +1,3 @@
-**[Standalone Rust CLI](packages/agent-rs/README.md)** · Build with `cargo build --locked --manifest-path packages/agent-rs/Cargo.toml`. This fork adds interactive chat and coding tools without a TypeScript server.
-
 <p align="center">
   <a href="https://opencode.ai">
     <picture>
