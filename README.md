@@ -1,3 +1,9 @@
+### Windows x64 · Rust desktop
+
+Double-click [OpenCode.cmd](OpenCode.cmd) in the checkout to build and open the native [Rune desktop app](packages/desktop/README.md). The first build needs Rustup, Visual Studio C++ Build Tools with the Windows SDK, Node.js, npm and internet access. Later launches use the local executable. Close the app and run `OpenCode.cmd build` after updating the checkout.
+
+This development build loads plugins from the repository, omits Office previews and uses the matching published OpenCode service for sessions and model requests. Keep the checkout with the executable.
+
 <p align="center">
   <a href="https://opencode.ai">
     <picture>
